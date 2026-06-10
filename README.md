@@ -25,3 +25,16 @@ The objective of this dashboard is to analyze business sales performance and ide
 
 Dashboard Preview
 ![Sales Dashboard](dashboard.png)
+
+## Author
+
+Rohit Yadav
+
+MCA Student | Aspiring Data Analyst
+
+### Skills
+Python | SQL | Excel | Power BI | Pandas | NumPy | Data Visualization
+
+---
+
+⭐ If you found this project useful, feel free to star this repository.
